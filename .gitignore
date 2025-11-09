@@ -1,0 +1,6 @@
+# Environment variable and Editor Files
+.env 
+.vscode/ 
+
+# Maven build files
+target/
